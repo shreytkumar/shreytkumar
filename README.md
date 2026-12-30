@@ -12,10 +12,12 @@ Mechanical Engineering student with a Biomedical Engineering minor at **Case Wes
 
 **[EEG band power extraction](https://github.com/shreytkumar/GenerateEEGBands)**: Python pipeline that turns raw EEG recordings into delta, theta, alpha, beta and gamma band powers. Feature extraction for my Alzheimer's research below.
 
+**[Home server lab](https://github.com/shreytkumar/homelab)**: a small server rack with an Arduino temperature sensor that logs to PostgreSQL and graphs live in Grafana. Proxmox, Docker, Linux (basic).
+
 ## Research
 
 - **Neural biomarker-based diagnosis of Alzheimer's disease** (2023 to 2025): machine learning on EEG features to screen for Alzheimer's. Published in the [Journal of Student Research](https://doi.org/10.47611/jsrhs.v13i4.7862); presented at BMES and IYRC.
-- **Prostate cancer care-state modeling** (Cancer Insights, 2024): random forest model that classified each patient's care state, for an NIH-funded project.
+- **Prostate cancer care-state modeling** (Cancer Insights, 2024): random forest model that classified each patient's care state, for an NCI-funded project.
 
 ## Skills
 
